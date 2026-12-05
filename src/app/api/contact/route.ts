@@ -16,7 +16,7 @@ export async function POST(req: NextRequest) {
 
     // ── Send via Resend (if configured) or log to console ────────────────────
     const RESEND_KEY = process.env.RESEND_API_KEY
-    const TO_EMAIL   = process.env.CONTACT_EMAIL || 'hello@elitemensguide.com'
+    const TO_EMAIL   = process.env.CONTACT_EMAIL || 'james@inetventures.com'
 
     if (RESEND_KEY) {
       const res = await fetch('https://api.resend.com/emails', {
